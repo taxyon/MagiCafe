@@ -1,0 +1,229 @@
+
+/* CONFIGURAÇÕES */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8fc;
+    color: #634b70;
+}
+
+/* MENU */
+
+header {
+    background-color: #f3dff5;
+    padding: 22px 8%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h1 {
+    color: #c46bc4;
+    font-size: 27px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #634b70;
+}
+
+nav a:hover {
+    color: #d47bcf;
+}
+
+/* BANNER */
+
+.inicio {
+    background-color: #fceefa;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 40px 5%;
+    gap: 20px;
+}
+
+.texto {
+    max-width: 430px;
+    text-align: center;
+}
+
+.rosa {
+    color: #d477c9;
+    font-size: 13px;
+}
+
+.texto h2 {
+    font-size: 38px;
+    margin: 20px 0;
+    color: #80528e;
+}
+
+.texto p {
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.texto a {
+    display: inline-block;
+    background-color: #cb80d0;
+    color: white;
+    padding: 13px 22px;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.texto a:hover {
+    background-color: #a85cb5;
+}
+
+/* PERSONAGENS */
+
+.personagem {
+    width: 25%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.madoka {
+    object-position: center;
+}
+
+.mami-sayaka {
+    object-position: right center;
+}
+
+/* CARDÁPIO */
+
+.cardapio {
+    padding: 65px 8%;
+}
+
+.titulo {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.titulo h2 {
+    font-size: 32px;
+    margin: 12px 0;
+    color: #80528e;
+}
+
+.titulo p {
+    color: #987ba5;
+}
+
+.produtos {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.produto {
+    background-color: white;
+    width: 250px;
+    text-align: center;
+    padding-bottom: 20px;
+    border-radius: 15px;
+    overflow: hidden;
+    border: 1px solid #efd9f2;
+    transition: 0.3s;
+}
+
+.produto:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px #d9b6e655;
+}
+
+.produto img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.produto h3 {
+    color: #b66ab9;
+    margin: 15px 0;
+}
+
+.produto p {
+    color: #987ba5;
+    font-size: 14px;
+    padding: 0 10px;
+}
+
+.produto strong {
+    display: block;
+    color: #c46bc4;
+    margin-top: 15px;
+}
+
+/* SOBRE */
+
+.sobre {
+    background-color: #f3e2f7;
+    padding: 60px 10%;
+    text-align: center;
+}
+
+.sobre h2 {
+    font-size: 32px;
+    margin: 15px 0;
+    color: #80528e;
+}
+
+.sobre p {
+    line-height: 1.8;
+    max-width: 550px;
+    margin: 15px auto;
+}
+
+/* CELULAR */
+
+@media (max-width: 700px) {
+
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+
+    .inicio {
+        flex-direction: column;
+    }
+
+    .personagem {
+        width: 75%;
+        height: 280px;
+    }
+
+    .texto h2 {
+        font-size: 30px;
+    }
+
+}
